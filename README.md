@@ -7,6 +7,7 @@ repos:
 - [funding-rate-table](https://github.com/LostInSpacexoxo/funding-rate-table): compare normalized perp funding rates across gate, kucoin, coinbase, hyperliquid, kraken and htx (cli, library, static html). [npm](https://www.npmjs.com/package/funding-rate-table)
 - [multi-exchange-order](https://github.com/LostInSpacexoxo/multi-exchange-order): preview and place one spot or perp order across gate, kucoin, coinbase, kraken, htx and hyperliquid (dry-run by default). [npm](https://www.npmjs.com/package/multi-exchange-order)
 - [twap-order-slicer](https://github.com/LostInSpacexoxo/twap-order-slicer): plan and execute guarded spot and linear perp twap schedules across gate, kucoin, coinbase, kraken, htx and hyperliquid (dry-run by default). [npm](https://www.npmjs.com/package/twap-order-slicer)
+- [ladder-order-builder](https://github.com/LostInSpacexoxo/ladder-order-builder): preview and place scaled spot and linear perp limit order ladders across gate, kucoin, coinbase, kraken, htx and hyperliquid (dry-run by default).
 
 the tools use the [siebly sdks](https://github.com/sieblyio) because they're easy to use (request signing, websocket reconnects, typescript types). i work often with the siebly team.
 
