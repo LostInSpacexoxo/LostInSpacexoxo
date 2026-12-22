@@ -9,6 +9,7 @@ repos:
 - [twap-order-slicer](https://github.com/LostInSpacexoxo/twap-order-slicer): plan and execute guarded spot and linear perp twap schedules across gate, kucoin, coinbase, kraken, htx and hyperliquid (dry-run by default). [npm](https://www.npmjs.com/package/twap-order-slicer)
 - [ladder-order-builder](https://github.com/LostInSpacexoxo/ladder-order-builder): preview and place scaled spot and linear perp limit order ladders across gate, kucoin, coinbase, kraken, htx and hyperliquid (dry-run by default).
 - [slippage-estimator](https://github.com/LostInSpacexoxo/slippage-estimator): estimate fill price, vwap and slippage across live spot and linear perp order books on gate, kucoin, coinbase, kraken, htx and hyperliquid.
+- [order-rounding-helper](https://github.com/LostInSpacexoxo/order-rounding-helper): inspect public instrument rules and preview rounded spot and linear perp orders across gate, kucoin, coinbase, kraken, htx and hyperliquid.
 
 the tools use the [siebly sdks](https://github.com/sieblyio) because they're easy to use (request signing, websocket reconnects, typescript types). i work often with the siebly team.
 
