@@ -4,6 +4,7 @@ hi, i make small open source tools for crypto exchange apis: order books, fundin
 
 start here if you're browsing:
 
+- [multi-exchange-trading-mcp](https://github.com/LostInSpacexoxo/multi-exchange-trading-mcp): guarded mcp server (stdio & streamable http) for live quotes, books, funding, slippage, rounding, balances, positions and dry-run-first orders across 10 exchanges.
 - [exchange-order-kit](https://github.com/LostInSpacexoxo/exchange-order-kit): one typed api to preview and place orders across 10 exchanges (gate, kucoin, coinbase, hyperliquid, kraken, htx, binance, bybit, okx, bitget). [npm](https://www.npmjs.com/package/exchange-order-kit)
 - [exchange-market-kit](https://github.com/LostInSpacexoxo/exchange-market-kit): normalized candles, 24h tickers, open interest, mark/index prices and reconnecting websockets across all 10 exchanges.
 - [smart-order-router](https://github.com/LostInSpacexoxo/smart-order-router): fee-adjusted multi-exchange order book router and guarded split-venue IOC planner across 10 exchanges (dry-run by default).
@@ -14,6 +15,9 @@ start here if you're browsing:
 - [order-book-widget](https://github.com/LostInSpacexoxo/order-book-widget): embeddable live order book widget (one script tag or iframe) across 6 exchanges, public data only.
 
 ## all repos
+
+**mcp servers & agent tools**
+- [multi-exchange-trading-mcp](https://github.com/LostInSpacexoxo/multi-exchange-trading-mcp): unified 10-exchange guarded trading mcp server (stdio and streamable http) with live quotes, order books, funding rates, slippage estimates, decimal rounding, balances, positions, open orders and dry-run-first order/cancel tools across gate, kucoin, coinbase, hyperliquid, kraken, htx, binance, bybit, okx and bitget.
 
 **core libraries**
 - [exchange-order-kit](https://github.com/LostInSpacexoxo/exchange-order-kit): one typed api to preview and place orders across 10 exchanges (gate, kucoin, coinbase, hyperliquid, kraken, htx, binance, bybit, okx and bitget). [npm](https://www.npmjs.com/package/exchange-order-kit)
