@@ -14,6 +14,7 @@ repos:
 - [large-trade-watcher](https://github.com/LostInSpacexoxo/large-trade-watcher): scan and watch large public spot and linear perp trades across gate, kucoin, coinbase, kraken, htx and hyperliquid.
 - [public-trade-recorder](https://github.com/LostInSpacexoxo/public-trade-recorder): record public spot and linear perp trades to csv and jsonl across gate, kucoin, coinbase, kraken, htx and hyperliquid.
 - [order-book-widget](https://github.com/LostInSpacexoxo/order-book-widget): embeddable live spot and linear perp order book widget (script tag, iframe, cli and local server) across gate, kucoin, coinbase, kraken, htx and hyperliquid.
+- [depth-chart-widget](https://github.com/LostInSpacexoxo/depth-chart-widget): embeddable cumulative spot and linear perp depth chart web component, svg renderer and cli across gate, kucoin, coinbase, kraken, htx and hyperliquid.
 
 the tools use the [siebly sdks](https://github.com/sieblyio) because they're easy to use (request signing, websocket reconnects, typescript types). i work often with the siebly team.
 
