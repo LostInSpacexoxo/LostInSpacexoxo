@@ -5,6 +5,7 @@ hi, i make small open source tools for crypto exchange apis: order books, fundin
 start here if you're browsing:
 
 - [multi-exchange-trading-mcp](https://github.com/LostInSpacexoxo/multi-exchange-trading-mcp): guarded mcp server (stdio & streamable http) for live quotes, books, funding, slippage, rounding, balances, positions and dry-run-first orders across 10 exchanges.
+- [exchange-agent-skills](https://github.com/LostInSpacexoxo/exchange-agent-skills): exchange-specific agent skill packs (`SKILL.md`), runnable dry-run helpers, MCP snippets and guarded CLI for gate, kucoin, coinbase, kraken and htx.
 - [siebly-sdk-bridge](https://github.com/LostInSpacexoxo/siebly-sdk-bridge): local json-rpc (stdio) and http/openapi 3.1 sidecar wrapping 10 exchange sdks for python, go, rust and openapi clients (dry-run by default).
 - [siebly-python-sdk](https://github.com/LostInSpacexoxo/siebly-python-sdk): typed sync and async python 3.13+ client over siebly-sdk-bridge across 10 exchanges (dry-run by default).
 - [siebly-go-sdk](https://github.com/LostInSpacexoxo/siebly-go-sdk): standard-library go client over siebly-sdk-bridge across 10 exchanges (dry-run by default).
@@ -20,8 +21,9 @@ start here if you're browsing:
 
 ## all repos
 
-**mcp servers, bridges & cross-language sdks**
+**mcp servers, agent skills, bridges & cross-language sdks**
 - [multi-exchange-trading-mcp](https://github.com/LostInSpacexoxo/multi-exchange-trading-mcp): unified 10-exchange guarded trading mcp server (stdio and streamable http) with live quotes, order books, funding rates, slippage estimates, decimal rounding, balances, positions, open orders and dry-run-first order/cancel tools across gate, kucoin, coinbase, hyperliquid, kraken, htx, binance, bybit, okx and bitget.
+- [exchange-agent-skills](https://github.com/LostInSpacexoxo/exchange-agent-skills): exchange-specific agent skill packs (`SKILL.md`), runnable dry-run helpers, client MCP configs (claude code/desktop, cursor, codex, opencode) and guarded CLI across gate, kucoin, coinbase, kraken and htx.
 - [siebly-sdk-bridge](https://github.com/LostInSpacexoxo/siebly-sdk-bridge): local json-rpc (stdio) and http/openapi 3.1 sidecar wrapping all 10 exchange sdks with dry-run defaults, notional/order caps, bearer auth and preserved sdk broker attribution for python, go, rust and openapi clients.
 - [siebly-python-sdk](https://github.com/LostInSpacexoxo/siebly-python-sdk): typed sync and async python 3.13+ sdk wrapper over siebly-sdk-bridge across all 10 exchanges (stdio json-rpc, http rest, http json-rpc) with decimal models, dry-run defaults and preserved sdk broker attribution.
 - [siebly-go-sdk](https://github.com/LostInSpacexoxo/siebly-go-sdk): idiomatic standard-library go sdk wrapper over siebly-sdk-bridge across all 10 exchanges (managed stdio json-rpc, http rest, http json-rpc) with exact decimals, dry-run defaults and preserved sdk broker attribution.
@@ -30,7 +32,7 @@ start here if you're browsing:
 **core libraries**
 - [exchange-order-kit](https://github.com/LostInSpacexoxo/exchange-order-kit): one typed api to preview and place orders across 10 exchanges (gate, kucoin, coinbase, hyperliquid, kraken, htx, binance, bybit, okx and bitget). [npm](https://www.npmjs.com/package/exchange-order-kit)
 - [exchange-market-kit](https://github.com/LostInSpacexoxo/exchange-market-kit): normalized public spot and linear perp candles/ohlcv, 24h tickers, open interest, mark/index prices and reconnecting websocket streams across 10 exchanges (gate, kucoin, coinbase, hyperliquid, kraken, htx, binance, bybit, okx and bitget).
-- [order-rounding-helper](https://github.com/LostInSpacexoxo/order-rounding-helper): inspect public instrument rules and preview rounded spot and linear perp orders across gate, kucoin, coinbase, kraken, htx and hyperliquid.
+- [order-rounding-helper](https://github.com/LostInSpacexoxo/order-rounding-helper): inspect public instrument rules and preview rounded spot and linear perp orders across gate, kucoin, coinbase, kraken, htx and hyperliquid. [npm](https://www.npmjs.com/package/order-rounding-helper)
 
 **execution & trading bots** (dry-run by default)
 - [multi-exchange-order](https://github.com/LostInSpacexoxo/multi-exchange-order): preview and place one spot or perp order across gate, kucoin, coinbase, kraken, htx and hyperliquid. [npm](https://www.npmjs.com/package/multi-exchange-order)
