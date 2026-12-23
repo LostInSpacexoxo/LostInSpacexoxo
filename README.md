@@ -17,6 +17,7 @@ repos:
 - [depth-chart-widget](https://github.com/LostInSpacexoxo/depth-chart-widget): embeddable cumulative spot and linear perp depth chart web component, svg renderer and cli across gate, kucoin, coinbase, kraken, htx and hyperliquid.
 - [dca-order-scheduler](https://github.com/LostInSpacexoxo/dca-order-scheduler): recurring fixed-notional spot and linear perp dca order scheduler with price guards, budget caps and resumable journal across gate, kucoin, coinbase, kraken, htx and hyperliquid (dry-run by default).
 - [bracket-order-manager](https://github.com/LostInSpacexoxo/bracket-order-manager): plan, size and supervise spot and linear perp bracket/oco orders (entry + take-profit + stop-loss) with resumable journal across gate, kucoin, coinbase, kraken, htx and hyperliquid (dry-run by default).
+- [portfolio-rebalancer](https://github.com/LostInSpacexoxo/portfolio-rebalancer): plan and execute target-weight spot portfolio rebalances with drift bands, sells-before-buys ordering, hard caps and resumable journal across gate, kucoin, coinbase, kraken, htx and hyperliquid (dry-run by default).
 
 the tools use the [siebly sdks](https://github.com/sieblyio) because they're easy to use (request signing, websocket reconnects, typescript types). i work often with the siebly team.
 
