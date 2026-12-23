@@ -16,6 +16,7 @@ repos:
 - [order-book-widget](https://github.com/LostInSpacexoxo/order-book-widget): embeddable live spot and linear perp order book widget (script tag, iframe, cli and local server) across gate, kucoin, coinbase, kraken, htx and hyperliquid.
 - [depth-chart-widget](https://github.com/LostInSpacexoxo/depth-chart-widget): embeddable cumulative spot and linear perp depth chart web component, svg renderer and cli across gate, kucoin, coinbase, kraken, htx and hyperliquid.
 - [dca-order-scheduler](https://github.com/LostInSpacexoxo/dca-order-scheduler): recurring fixed-notional spot and linear perp dca order scheduler with price guards, budget caps and resumable journal across gate, kucoin, coinbase, kraken, htx and hyperliquid (dry-run by default).
+- [bracket-order-manager](https://github.com/LostInSpacexoxo/bracket-order-manager): plan, size and supervise spot and linear perp bracket/oco orders (entry + take-profit + stop-loss) with resumable journal across gate, kucoin, coinbase, kraken, htx and hyperliquid (dry-run by default).
 
 the tools use the [siebly sdks](https://github.com/sieblyio) because they're easy to use (request signing, websocket reconnects, typescript types). i work often with the siebly team.
 
