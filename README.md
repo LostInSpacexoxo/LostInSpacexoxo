@@ -8,6 +8,7 @@ start here if you're browsing:
 - [siebly-sdk-bridge](https://github.com/LostInSpacexoxo/siebly-sdk-bridge): local json-rpc (stdio) and http/openapi 3.1 sidecar wrapping 10 exchange sdks for python, go, rust and openapi clients (dry-run by default).
 - [siebly-python-sdk](https://github.com/LostInSpacexoxo/siebly-python-sdk): typed sync and async python 3.13+ client over siebly-sdk-bridge across 10 exchanges (dry-run by default).
 - [siebly-go-sdk](https://github.com/LostInSpacexoxo/siebly-go-sdk): standard-library go client over siebly-sdk-bridge across 10 exchanges (dry-run by default).
+- [siebly-rust-sdk](https://github.com/LostInSpacexoxo/siebly-rust-sdk): typed async rust client over siebly-sdk-bridge across 10 exchanges (dry-run by default).
 - [exchange-order-kit](https://github.com/LostInSpacexoxo/exchange-order-kit): one typed api to preview and place orders across 10 exchanges (gate, kucoin, coinbase, hyperliquid, kraken, htx, binance, bybit, okx, bitget). [npm](https://www.npmjs.com/package/exchange-order-kit)
 - [exchange-market-kit](https://github.com/LostInSpacexoxo/exchange-market-kit): normalized candles, 24h tickers, open interest, mark/index prices and reconnecting websockets across all 10 exchanges.
 - [smart-order-router](https://github.com/LostInSpacexoxo/smart-order-router): fee-adjusted multi-exchange order book router and guarded split-venue IOC planner across 10 exchanges (dry-run by default).
@@ -24,6 +25,7 @@ start here if you're browsing:
 - [siebly-sdk-bridge](https://github.com/LostInSpacexoxo/siebly-sdk-bridge): local json-rpc (stdio) and http/openapi 3.1 sidecar wrapping all 10 exchange sdks with dry-run defaults, notional/order caps, bearer auth and preserved sdk broker attribution for python, go, rust and openapi clients.
 - [siebly-python-sdk](https://github.com/LostInSpacexoxo/siebly-python-sdk): typed sync and async python 3.13+ sdk wrapper over siebly-sdk-bridge across all 10 exchanges (stdio json-rpc, http rest, http json-rpc) with decimal models, dry-run defaults and preserved sdk broker attribution.
 - [siebly-go-sdk](https://github.com/LostInSpacexoxo/siebly-go-sdk): idiomatic standard-library go sdk wrapper over siebly-sdk-bridge across all 10 exchanges (managed stdio json-rpc, http rest, http json-rpc) with exact decimals, dry-run defaults and preserved sdk broker attribution.
+- [siebly-rust-sdk](https://github.com/LostInSpacexoxo/siebly-rust-sdk): typed async rust sdk wrapper crate over siebly-sdk-bridge across all 10 exchanges (managed stdio json-rpc, http rest, http json-rpc) with exact decimal strings, dry-run defaults and preserved sdk broker attribution.
 
 **core libraries**
 - [exchange-order-kit](https://github.com/LostInSpacexoxo/exchange-order-kit): one typed api to preview and place orders across 10 exchanges (gate, kucoin, coinbase, hyperliquid, kraken, htx, binance, bybit, okx and bitget). [npm](https://www.npmjs.com/package/exchange-order-kit)
@@ -48,7 +50,7 @@ start here if you're browsing:
 - [funding-rate-table](https://github.com/LostInSpacexoxo/funding-rate-table): compare normalized perp funding rates across gate, kucoin, coinbase, hyperliquid, kraken and htx (cli, library, static html). [npm](https://www.npmjs.com/package/funding-rate-table)
 - [spot-perp-basis-scanner](https://github.com/LostInSpacexoxo/spot-perp-basis-scanner): spot-perpetual basis and cash-and-carry yield scanner with hedged spot-buy / perp-short IOC order planner, hard caps and resumable journal across 9 exchanges (gate, kucoin, kraken, htx, hyperliquid, binance, bybit, okx and bitget).
 - [cross-exchange-spread-monitor](https://github.com/LostInSpacexoxo/cross-exchange-spread-monitor): compare live spot and linear perp order books and directed spreads across gate, kucoin, coinbase, kraken, htx and hyperliquid.
-- [slippage-estimator](https://github.com/LostInSpacexoxo/slippage-estimator): estimate fill price, vwap and slippage across live spot and linear perp order books on gate, kucoin, coinbase, kraken, htx and hyperliquid.
+- [slippage-estimator](https://github.com/LostInSpacexoxo/slippage-estimator): estimate fill price, vwap and slippage across live spot and linear perp order books on gate, kucoin, coinbase, kraken, htx and hyperliquid. [npm](https://www.npmjs.com/package/slippage-estimator)
 - [large-trade-watcher](https://github.com/LostInSpacexoxo/large-trade-watcher): scan and watch large public spot and linear perp trades across gate, kucoin, coinbase, kraken, htx and hyperliquid.
 - [public-trade-recorder](https://github.com/LostInSpacexoxo/public-trade-recorder): record public spot and linear perp trades to csv and jsonl across gate, kucoin, coinbase, kraken, htx and hyperliquid.
 - [ohlcv-funding-exporter](https://github.com/LostInSpacexoxo/ohlcv-funding-exporter): export historical candles and funding rates from 10 exchanges to csv, jsonl or sqlite, with gap checks and resume.
