@@ -26,6 +26,7 @@ repos:
 - [multi-exchange-portfolio-monitor](https://github.com/LostInSpacexoxo/multi-exchange-portfolio-monitor): unified spot balances, linear perp positions, open orders and exposure monitor with dry-run-first cancel-all and reduce-only IOC flatten panic switch across 10 exchanges (gate, kucoin, coinbase, hyperliquid, kraken, htx, binance, bybit, okx and bitget; dry-run by default).
 - [iceberg-chase-order-bot](https://github.com/LostInSpacexoxo/iceberg-chase-order-bot): bounded iceberg and chase-limit execution bot that slices large spot and linear perp orders into visible clips, re-pegs within a max chase bound and journals fills across gate, kucoin, coinbase, hyperliquid, kraken and htx (dry-run by default).
 - [trailing-stop-guardian](https://github.com/LostInSpacexoxo/trailing-stop-guardian): decimal trailing-stop and breakeven position guardian (percent or ATR) with hard caps and durable run journal across gate, kucoin, coinbase, hyperliquid, kraken and htx (dry-run by default).
+- [ohlcv-funding-exporter](https://github.com/LostInSpacexoxo/ohlcv-funding-exporter): export historical candles and funding rates from 10 exchanges to csv, jsonl or sqlite, with gap checks and resume
 
 the tools use the [siebly sdks](https://github.com/sieblyio) because they're easy to use (request signing, websocket reconnects, typescript types). i work often with the siebly team.
 
