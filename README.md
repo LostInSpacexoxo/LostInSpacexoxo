@@ -20,6 +20,7 @@ repos:
 - [portfolio-rebalancer](https://github.com/LostInSpacexoxo/portfolio-rebalancer): plan and execute target-weight spot portfolio rebalances with drift bands, sells-before-buys ordering, hard caps and resumable journal across gate, kucoin, coinbase, kraken, htx and hyperliquid (dry-run by default).
 - [grid-order-manager](https://github.com/LostInSpacexoxo/grid-order-manager): plan and supervise arithmetic or geometric spot and linear perp limit order grids with fee-aware spacing, fill-to-counter cycling, hard caps and resumable journal across gate, kucoin, coinbase, kraken, htx and hyperliquid (dry-run by default).
 - [exchange-market-kit](https://github.com/LostInSpacexoxo/exchange-market-kit): normalized public spot and linear perp candles/ohlcv, 24h tickers, open interest, mark/index prices and reconnecting websocket streams across 10 exchanges (gate, kucoin, coinbase, hyperliquid, kraken, htx, binance, bybit, okx and bitget).
+- [tradingview-order-relay](https://github.com/LostInSpacexoxo/tradingview-order-relay): self-hosted tradingview webhook order planner and relay with shared-secret/hmac auth, live instrument rounding, hard risk caps and resumable journal across gate, kucoin, coinbase, hyperliquid, kraken and htx (dry-run by default).
 
 the tools use the [siebly sdks](https://github.com/sieblyio) because they're easy to use (request signing, websocket reconnects, typescript types). i work often with the siebly team.
 
