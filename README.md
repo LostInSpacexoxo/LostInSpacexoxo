@@ -27,6 +27,7 @@ start here if you're browsing:
 - [kucoin-mcp-server](https://github.com/LostInSpacexoxo/kucoin-mcp-server): guarded kucoin spot and usdt futures mcp server (stdio and streamable http) with 13 tools for live quotes, order books, candles, funding, rounding, slippage and dry-run-first order/cancel.
 - [coinbase-mcp-server](https://github.com/LostInSpacexoxo/coinbase-mcp-server): guarded coinbase advanced trade spot, us futures and international perpetuals mcp server (stdio and streamable http) with 13 tools for live quotes, order books, candles, funding, rounding, slippage and dry-run-first order/cancel.
 - [kraken-mcp-server](https://github.com/LostInSpacexoxo/kraken-mcp-server): guarded kraken spot and linear perpetual futures mcp server (stdio and streamable http) with 13 tools for live quotes, order books, candles, funding, rounding, slippage and dry-run-first order/cancel.
+- [htx-mcp-server](https://github.com/LostInSpacexoxo/htx-mcp-server): guarded htx spot and linear perpetual swap mcp server (stdio & streamable http) with market data, rounding, slippage preview, dry-run-first orders and claude/cursor/codex/opencode configs.
 - [exchange-agent-skills](https://github.com/LostInSpacexoxo/exchange-agent-skills): exchange-specific agent skill packs (`SKILL.md`), runnable dry-run helpers, client MCP configs (claude code/desktop, cursor, codex, opencode) and guarded CLI across gate, kucoin, coinbase, kraken and htx.
 - [siebly-sdk-bridge](https://github.com/LostInSpacexoxo/siebly-sdk-bridge): local json-rpc (stdio) and http/openapi 3.1 sidecar wrapping all 10 exchange sdks with dry-run defaults, notional/order caps, bearer auth and preserved sdk broker attribution for python, go, rust and openapi clients.
 - [siebly-python-sdk](https://github.com/LostInSpacexoxo/siebly-python-sdk): typed sync and async python 3.13+ sdk wrapper over siebly-sdk-bridge across all 10 exchanges (stdio json-rpc, http rest, http json-rpc) with decimal models, dry-run defaults and preserved sdk broker attribution.
@@ -63,7 +64,7 @@ start here if you're browsing:
 
 **embeddable browser widgets** (public data only)
 - [order-book-widget](https://github.com/LostInSpacexoxo/order-book-widget): embeddable live spot and linear perp order book widget (script tag, iframe, cli and local server) across gate, kucoin, coinbase, kraken, htx and hyperliquid. [npm](https://www.npmjs.com/package/order-book-widget)
-- [depth-chart-widget](https://github.com/LostInSpacexoxo/depth-chart-widget): embeddable cumulative spot and linear perp depth chart web component, svg renderer and cli across gate, kucoin, coinbase, kraken, htx and hyperliquid.
+- [depth-chart-widget](https://github.com/LostInSpacexoxo/depth-chart-widget): embeddable cumulative spot and linear perp depth chart web component, svg renderer and cli across gate, kucoin, coinbase, kraken, htx and hyperliquid. [npm](https://www.npmjs.com/package/depth-chart-widget)
 - [ticker-tape-widget](https://github.com/LostInSpacexoxo/ticker-tape-widget): embeddable live spot and linear perp ticker tape and cross-exchange best bid/ask comparison bar (one script tag, iframe, cli and local server) across 10 exchanges (gate, kucoin, coinbase, hyperliquid, kraken, htx, binance, bybit, okx and bitget).
 
 **starter examples**
