@@ -54,6 +54,7 @@ start here if you're browsing:
 
 **execution & trading bots** (dry-run by default)
 - [funding-arb-executor](https://github.com/LostInSpacexoxo/funding-arb-executor): cross-venue delta-neutral funding-rate arbitrage scanner, synchronized spot-perp/perp-perp lot planner and guarded two-leg IOC executor with hard caps and resumable jsonl journal across 9 exchanges (gate, kucoin, hyperliquid, kraken, htx, binance, bybit, okx and bitget).
+- [exchange-paper-trader](https://github.com/LostInSpacexoxo/exchange-paper-trader): multi-exchange paper trading simulator and guarded live-switch cli/library filling against live books with real tick/lot rounding, fees, slippage, durable journal, and `--live --confirm-live` execution across 10 exchanges.
 - [multi-exchange-order](https://github.com/LostInSpacexoxo/multi-exchange-order): preview and place one spot or perp order across gate, kucoin, coinbase, kraken, htx and hyperliquid. [npm](https://www.npmjs.com/package/multi-exchange-order)
 - [smart-order-router](https://github.com/LostInSpacexoxo/smart-order-router): fee-adjusted multi-exchange order book router and guarded split-venue IOC execution planner with hard caps and resumable journal across 10 exchanges (gate, kucoin, coinbase, hyperliquid, kraken, htx, binance, bybit, okx and bitget).
 - [twap-order-slicer](https://github.com/LostInSpacexoxo/twap-order-slicer): plan and execute guarded spot and linear perp twap schedules across gate, kucoin, coinbase, kraken, htx and hyperliquid. [npm](https://www.npmjs.com/package/twap-order-slicer)
