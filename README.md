@@ -17,7 +17,7 @@ start here if you're browsing:
 - [spot-perp-basis-scanner](https://github.com/LostInSpacexoxo/spot-perp-basis-scanner): spot-perp basis and cash-and-carry scanner with hedged spot-buy / perp-short planner across 9 exchanges.
 - [grid-order-manager](https://github.com/LostInSpacexoxo/grid-order-manager): arithmetic and geometric spot/perp limit order grids with fee-aware spacing and resumable journal (dry-run by default).
 - [ohlcv-funding-exporter](https://github.com/LostInSpacexoxo/ohlcv-funding-exporter): export historical candles and funding rates from 10 exchanges to csv, jsonl or sqlite with gap checks and resume.
-- [order-book-widget](https://github.com/LostInSpacexoxo/order-book-widget): embeddable live order book widget (one script tag or iframe) across 6 exchanges, public data only.
+- [order-book-widget](https://github.com/LostInSpacexoxo/order-book-widget): embeddable live order book widget (one script tag or iframe) across 6 exchanges, public data only. [npm](https://www.npmjs.com/package/order-book-widget)
 
 ## all repos
 
@@ -26,6 +26,7 @@ start here if you're browsing:
 - [gateio-mcp-server](https://github.com/LostInSpacexoxo/gateio-mcp-server): guarded gate.io spot and usdt futures mcp server (stdio and streamable http) with 13 tools for live quotes, order books, candles, funding, rounding, slippage and dry-run-first order/cancel.
 - [kucoin-mcp-server](https://github.com/LostInSpacexoxo/kucoin-mcp-server): guarded kucoin spot and usdt futures mcp server (stdio and streamable http) with 13 tools for live quotes, order books, candles, funding, rounding, slippage and dry-run-first order/cancel.
 - [coinbase-mcp-server](https://github.com/LostInSpacexoxo/coinbase-mcp-server): guarded coinbase advanced trade spot, us futures and international perpetuals mcp server (stdio and streamable http) with 13 tools for live quotes, order books, candles, funding, rounding, slippage and dry-run-first order/cancel.
+- [kraken-mcp-server](https://github.com/LostInSpacexoxo/kraken-mcp-server): guarded kraken spot and linear perpetual futures mcp server (stdio and streamable http) with 13 tools for live quotes, order books, candles, funding, rounding, slippage and dry-run-first order/cancel.
 - [exchange-agent-skills](https://github.com/LostInSpacexoxo/exchange-agent-skills): exchange-specific agent skill packs (`SKILL.md`), runnable dry-run helpers, client MCP configs (claude code/desktop, cursor, codex, opencode) and guarded CLI across gate, kucoin, coinbase, kraken and htx.
 - [siebly-sdk-bridge](https://github.com/LostInSpacexoxo/siebly-sdk-bridge): local json-rpc (stdio) and http/openapi 3.1 sidecar wrapping all 10 exchange sdks with dry-run defaults, notional/order caps, bearer auth and preserved sdk broker attribution for python, go, rust and openapi clients.
 - [siebly-python-sdk](https://github.com/LostInSpacexoxo/siebly-python-sdk): typed sync and async python 3.13+ sdk wrapper over siebly-sdk-bridge across all 10 exchanges (stdio json-rpc, http rest, http json-rpc) with decimal models, dry-run defaults and preserved sdk broker attribution.
@@ -61,7 +62,7 @@ start here if you're browsing:
 - [ohlcv-funding-exporter](https://github.com/LostInSpacexoxo/ohlcv-funding-exporter): export historical candles and funding rates from 10 exchanges to csv, jsonl or sqlite, with gap checks and resume.
 
 **embeddable browser widgets** (public data only)
-- [order-book-widget](https://github.com/LostInSpacexoxo/order-book-widget): embeddable live spot and linear perp order book widget (script tag, iframe, cli and local server) across gate, kucoin, coinbase, kraken, htx and hyperliquid.
+- [order-book-widget](https://github.com/LostInSpacexoxo/order-book-widget): embeddable live spot and linear perp order book widget (script tag, iframe, cli and local server) across gate, kucoin, coinbase, kraken, htx and hyperliquid. [npm](https://www.npmjs.com/package/order-book-widget)
 - [depth-chart-widget](https://github.com/LostInSpacexoxo/depth-chart-widget): embeddable cumulative spot and linear perp depth chart web component, svg renderer and cli across gate, kucoin, coinbase, kraken, htx and hyperliquid.
 - [ticker-tape-widget](https://github.com/LostInSpacexoxo/ticker-tape-widget): embeddable live spot and linear perp ticker tape and cross-exchange best bid/ask comparison bar (one script tag, iframe, cli and local server) across 10 exchanges (gate, kucoin, coinbase, hyperliquid, kraken, htx, binance, bybit, okx and bitget).
 
