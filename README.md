@@ -47,6 +47,7 @@ start here if you're browsing:
 - [python-mcp-trading-examples](https://github.com/LostInSpacexoxo/python-mcp-trading-examples): zero-dependency python 3.13+ stdio and streamable http mcp client, 6 runnable examples, cli and guarded agent starter driving multi-exchange-trading-mcp across 10 exchanges (dry-run by default).
 - [go-mcp-trading-examples](https://github.com/LostInSpacexoxo/go-mcp-trading-examples): zero-dependency go 1.22+ stdio and streamable http mcp client, cli and 6 runnable examples driving multi-exchange-trading-mcp across 10 exchanges (dry-run by default).
 - [rust-mcp-trading-examples](https://github.com/LostInSpacexoxo/rust-mcp-trading-examples): typed async rust mcp client (stdio and streamable http), `siebly-mcp-rs` cli and 6 runnable examples driving multi-exchange-trading-mcp across 10 exchanges (dry-run by default).
+- [openapi-client-gen-kit](https://github.com/LostInSpacexoxo/openapi-client-gen-kit): generate typed python, go, rust, c#, java, php and ruby clients from siebly-sdk-bridge's openapi 3.1 contract with dry-run examples and preserved sdk broker attribution across 10 exchanges.
 
 **core libraries**
 - [exchange-order-kit](https://github.com/LostInSpacexoxo/exchange-order-kit): one typed api to preview and place orders across 10 exchanges (gate, kucoin, coinbase, hyperliquid, kraken, htx, binance, bybit, okx and bitget). [npm](https://www.npmjs.com/package/exchange-order-kit)
