@@ -124,6 +124,9 @@ start here if you're browsing:
 - [multi-exchange-ohlcv-gap-auditor](https://github.com/LostInSpacexoxo/multi-exchange-ohlcv-gap-auditor): keyless multi-exchange OHLCV candle completeness, timestamp-gap, outlier-wick, and cross-venue close-price divergence auditor across 10 exchanges.
 - [crypto-peg-depeg-monitor](https://github.com/LostInSpacexoxo/crypto-peg-depeg-monitor): keyless stablecoin and wrapped-asset peg/depeg monitor tracking live cross-venue bid/ask deviations, L2 exit slippage, and dry-run-first guarded exits across 10 exchanges.
 
+- [exchange-margin-tier-inspector](https://github.com/LostInSpacexoxo/exchange-margin-tier-inspector): keyless perpetual leverage bracket, maintenance-margin tier, max-position notional, and liquidation-price inspector across 10 exchanges.
+- [multi-exchange-funding-ledger](https://github.com/LostInSpacexoxo/multi-exchange-funding-ledger): keyless perpetual funding-payment estimator and position funding-cost ledger combining live funding-rate history with local position CSV/JSON across 10 exchanges.
+
 **embeddable browser widgets** (public data only)
 - [perp-funding-calendar-widget](https://github.com/LostInSpacexoxo/perp-funding-calendar-widget): embeddable perpetual funding settlement countdown and annualized APR calendar web component (one script tag, static demo, cli snapshot and local server) across 10 exchanges, public data only.
 - [arb-spread-matrix-widget](https://github.com/LostInSpacexoxo/arb-spread-matrix-widget): embeddable cross-exchange bid/ask spread matrix web component highlighting executable bid-above-ask routes net of taker fees (one script tag, cli snapshot and local server) across 10 exchanges, public data only.
