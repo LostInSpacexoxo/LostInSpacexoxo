@@ -20,7 +20,7 @@ start here if you're browsing:
 - [multi-exchange-portfolio-monitor](https://github.com/LostInSpacexoxo/multi-exchange-portfolio-monitor): unified balances, perp positions and open orders across 10 exchanges with dry-run cancel-all and flatten switch.
 - [spot-perp-basis-scanner](https://github.com/LostInSpacexoxo/spot-perp-basis-scanner): spot-perp basis and cash-and-carry scanner with hedged spot-buy / perp-short planner across 9 exchanges.
 - [grid-order-manager](https://github.com/LostInSpacexoxo/grid-order-manager): arithmetic and geometric spot/perp limit order grids with fee-aware spacing and resumable journal (dry-run by default). [npm](https://www.npmjs.com/package/grid-order-manager)
-- [ohlcv-funding-exporter](https://github.com/LostInSpacexoxo/ohlcv-funding-exporter): export historical candles and funding rates from 10 exchanges to csv, jsonl or sqlite with gap checks and resume.
+- [ohlcv-funding-exporter](https://github.com/LostInSpacexoxo/ohlcv-funding-exporter): export historical candles and funding rates from 10 exchanges to csv, jsonl or sqlite with gap checks and resume. [npm](https://www.npmjs.com/package/ohlcv-funding-exporter)
 - [order-book-widget](https://github.com/LostInSpacexoxo/order-book-widget): embeddable live order book widget (one script tag or iframe) across 6 exchanges, public data only. [npm](https://www.npmjs.com/package/order-book-widget)
 
 ## all repos
@@ -128,7 +128,7 @@ start here if you're browsing:
 - [slippage-estimator](https://github.com/LostInSpacexoxo/slippage-estimator): estimate fill price, vwap and slippage across live spot and linear perp order books on gate, kucoin, coinbase, kraken, htx and hyperliquid. [npm](https://www.npmjs.com/package/slippage-estimator)
 - [large-trade-watcher](https://github.com/LostInSpacexoxo/large-trade-watcher): scan and watch large public spot and linear perp trades across gate, kucoin, coinbase, kraken, htx and hyperliquid. [npm](https://www.npmjs.com/package/large-trade-watcher)
 - [public-trade-recorder](https://github.com/LostInSpacexoxo/public-trade-recorder): record public spot and linear perp trades to csv and jsonl across gate, kucoin, coinbase, kraken, htx and hyperliquid. [npm](https://www.npmjs.com/package/public-trade-recorder)
-- [ohlcv-funding-exporter](https://github.com/LostInSpacexoxo/ohlcv-funding-exporter): export historical candles and funding rates from 10 exchanges to csv, jsonl or sqlite, with gap checks and resume.
+- [ohlcv-funding-exporter](https://github.com/LostInSpacexoxo/ohlcv-funding-exporter): export historical candles and funding rates from 10 exchanges to csv, jsonl or sqlite, with gap checks and resume. [npm](https://www.npmjs.com/package/ohlcv-funding-exporter)
 - [multi-exchange-snapshot-archiver](https://github.com/LostInSpacexoxo/multi-exchange-snapshot-archiver): archive and verify public OHLCV candles, L2 order books and perpetual funding rates as NDJSON or CSV with resumable cursors, gap detection and SHA-256 manifests across 10 exchanges.
 - [multi-exchange-ohlcv-gap-auditor](https://github.com/LostInSpacexoxo/multi-exchange-ohlcv-gap-auditor): keyless multi-exchange OHLCV candle completeness, timestamp-gap, outlier-wick, and cross-venue close-price divergence auditor across 10 exchanges.
 - [crypto-peg-depeg-monitor](https://github.com/LostInSpacexoxo/crypto-peg-depeg-monitor): keyless stablecoin and wrapped-asset peg/depeg monitor tracking live cross-venue bid/ask deviations, L2 exit slippage, and dry-run-first guarded exits across 10 exchanges.
