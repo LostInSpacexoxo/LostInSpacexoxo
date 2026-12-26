@@ -120,6 +120,7 @@ start here if you're browsing:
 - [large-trade-watcher](https://github.com/LostInSpacexoxo/large-trade-watcher): scan and watch large public spot and linear perp trades across gate, kucoin, coinbase, kraken, htx and hyperliquid. [npm](https://www.npmjs.com/package/large-trade-watcher)
 - [public-trade-recorder](https://github.com/LostInSpacexoxo/public-trade-recorder): record public spot and linear perp trades to csv and jsonl across gate, kucoin, coinbase, kraken, htx and hyperliquid. [npm](https://www.npmjs.com/package/public-trade-recorder)
 - [ohlcv-funding-exporter](https://github.com/LostInSpacexoxo/ohlcv-funding-exporter): export historical candles and funding rates from 10 exchanges to csv, jsonl or sqlite, with gap checks and resume.
+- [multi-exchange-snapshot-archiver](https://github.com/LostInSpacexoxo/multi-exchange-snapshot-archiver): archive and verify public OHLCV candles, L2 order books and perpetual funding rates as NDJSON or CSV with resumable cursors, gap detection and SHA-256 manifests across 10 exchanges.
 
 **embeddable browser widgets** (public data only)
 - [perp-funding-calendar-widget](https://github.com/LostInSpacexoxo/perp-funding-calendar-widget): embeddable perpetual funding settlement countdown and annualized APR calendar web component (one script tag, static demo, cli snapshot and local server) across 10 exchanges, public data only.
