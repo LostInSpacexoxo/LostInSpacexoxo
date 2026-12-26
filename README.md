@@ -140,3 +140,5 @@ the tools use the [siebly sdks](https://github.com/sieblyio) because they're eas
 order commands are dry-run by default and only send real orders with `--live` and your own api keys. nothing here is financial advice.
 - [vercel-ai-trading-tools](https://github.com/LostInSpacexoxo/vercel-ai-trading-tools) — Guarded Vercel AI SDK toolset for live quotes, L2 slippage, precision rounding, and dry-run-first orders across 10 crypto exchanges.
 - [iceberg-order-slicer](https://github.com/LostInSpacexoxo/iceberg-order-slicer) — Guarded iceberg and visible-reserve limit order slicer with crash-safe JSONL journal and dry-run default across 10 crypto exchanges.
+- [trailing-stop-order-daemon](https://github.com/LostInSpacexoxo/trailing-stop-order-daemon) — Client-side trailing stop-loss and take-profit watcher with dry-run-first guarded exit orders across 10 crypto exchanges.
+- [portfolio-correlation-matrix-cli](https://github.com/LostInSpacexoxo/portfolio-correlation-matrix-cli) — Keyless multi-exchange asset return correlation, beta, and rolling drawdown matrix CLI and library across 10 crypto exchanges.
