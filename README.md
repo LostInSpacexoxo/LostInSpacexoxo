@@ -131,6 +131,8 @@ start here if you're browsing:
 - [exchange-margin-tier-inspector](https://github.com/LostInSpacexoxo/exchange-margin-tier-inspector): keyless perpetual leverage bracket, maintenance-margin tier, max-position notional, and liquidation-price inspector across 10 exchanges.
 - [multi-exchange-funding-ledger](https://github.com/LostInSpacexoxo/multi-exchange-funding-ledger): keyless perpetual funding-payment estimator and position funding-cost ledger combining live funding-rate history with local position CSV/JSON across 10 exchanges.
 - [spot-perp-lead-lag-analyzer](https://github.com/LostInSpacexoxo/spot-perp-lead-lag-analyzer): keyless spot-versus-perp lead/lag, cross-correlation, directional predictability, and basis half-life analyzer across 10 exchanges.
+- [orderbook-replenishment-scanner](https://github.com/LostInSpacexoxo/orderbook-replenishment-scanner): keyless L2 order-book replenishment scanner measuring depth refills after public trades, with dry-run-first passive limit order planning across 10 exchanges.
+- [multi-exchange-quote-staleness-monitor](https://github.com/LostInSpacexoxo/multi-exchange-quote-staleness-monitor): keyless quote and order-book staleness monitor flagging aged timestamps, frozen books, and cross-venue mid divergence with NDJSON alerts across 10 exchanges.
 
 **embeddable browser widgets** (public data only)
 - [perp-funding-calendar-widget](https://github.com/LostInSpacexoxo/perp-funding-calendar-widget): embeddable perpetual funding settlement countdown and annualized APR calendar web component (one script tag, static demo, cli snapshot and local server) across 10 exchanges, public data only.
