@@ -186,3 +186,5 @@ order commands are dry-run by default and only send real orders with `--live` an
 - [multi-exchange-market-breadth-cli](https://github.com/LostInSpacexoxo/multi-exchange-market-breadth-cli) — keyless cross-venue advance/decline breadth, dispersion, BTC-beta correlation & dry-run-first basket-rebalance CLI across all 10 Siebly SDKs
 - [multi-exchange-candle-pattern-cli](https://github.com/LostInSpacexoxo/multi-exchange-candle-pattern-cli) — keyless multi-timeframe candlestick pattern, breakout, and volume-confirmation scanner CLI across all 10 Siebly SDKs with dry-run-first order templates
 - [multi-exchange-funding-countdown-widget](https://github.com/LostInSpacexoxo/multi-exchange-funding-countdown-widget) — embeddable plain HTML/JS live perpetual funding countdown, next-settlement yield, and annualised APR comparison widget across all 10 Siebly SDKs
+
+- [multi-exchange-drawdown-audit-cli](https://github.com/LostInSpacexoxo/multi-exchange-drawdown-audit-cli) — keyless rolling OHLCV drawdown, underwater duration, recovery factor, Sortino/Calmar benchmark CLI and dry-run-first protective sell-stop planner across all 10 Siebly SDKs
