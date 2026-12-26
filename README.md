@@ -138,3 +138,5 @@ start here if you're browsing:
 the tools use the [siebly sdks](https://github.com/sieblyio) because they're easy to use (request signing, websocket reconnects, typescript types). i work often with the siebly team.
 
 order commands are dry-run by default and only send real orders with `--live` and your own api keys. nothing here is financial advice.
+- [vercel-ai-trading-tools](https://github.com/LostInSpacexoxo/vercel-ai-trading-tools) — Guarded Vercel AI SDK toolset for live quotes, L2 slippage, precision rounding, and dry-run-first orders across 10 crypto exchanges.
+- [iceberg-order-slicer](https://github.com/LostInSpacexoxo/iceberg-order-slicer) — Guarded iceberg and visible-reserve limit order slicer with crash-safe JSONL journal and dry-run default across 10 crypto exchanges.
