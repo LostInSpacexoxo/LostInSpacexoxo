@@ -61,6 +61,8 @@ start here if you're browsing:
 - [rust-mcp-trading-examples](https://github.com/LostInSpacexoxo/rust-mcp-trading-examples): typed async rust mcp client (stdio and streamable http), `siebly-mcp-rs` cli and 6 runnable examples driving multi-exchange-trading-mcp across 10 exchanges (dry-run by default).
 - [openapi-client-gen-kit](https://github.com/LostInSpacexoxo/openapi-client-gen-kit): generate typed python, go, rust, c#, java, php and ruby clients from siebly-sdk-bridge's openapi 3.1 contract with dry-run examples and preserved sdk broker attribution across 10 exchanges.
 
+- [risk-compliance-mcp](https://github.com/LostInSpacexoxo/risk-compliance-mcp): pre-trade risk gate, exposure caps, L2 slippage/spread validation and emergency kill-switch MCP server (stdio & Streamable HTTP) with dry-run-first guarded execution across 10 exchanges (gate, kucoin, coinbase, hyperliquid, kraken, htx, binance, bybit, okx and bitget).
+
 **core libraries**
 - [exchange-order-kit](https://github.com/LostInSpacexoxo/exchange-order-kit): one typed api to preview and place orders across 10 exchanges (gate, kucoin, coinbase, hyperliquid, kraken, htx, binance, bybit, okx and bitget). [npm](https://www.npmjs.com/package/exchange-order-kit)
 - [exchange-market-kit](https://github.com/LostInSpacexoxo/exchange-market-kit): normalized public spot and linear perp candles/ohlcv, 24h tickers, open interest, mark/index prices and reconnecting websocket streams across 10 exchanges (gate, kucoin, coinbase, hyperliquid, kraken, htx, binance, bybit, okx and bitget). [npm](https://www.npmjs.com/package/exchange-market-kit)
@@ -96,6 +98,8 @@ start here if you're browsing:
 - [multi-exchange-portfolio-monitor](https://github.com/LostInSpacexoxo/multi-exchange-portfolio-monitor): unified spot balances, linear perp positions, open orders and exposure monitor with dry-run-first cancel-all and reduce-only IOC flatten panic switch across 10 exchanges (gate, kucoin, coinbase, hyperliquid, kraken, htx, binance, bybit, okx and bitget).
 
 - [chase-limit-executor](https://github.com/LostInSpacexoxo/chase-limit-executor): BBO post-only chase-limit order executor with tick-reprice loop, max-slip ceiling, IOC/abort fallback, hard risk caps and crash-recoverable JSONL journal across 10 exchanges (gate, kucoin, coinbase, hyperliquid, kraken, htx, binance, bybit, okx and bitget).
+
+- [basis-carry-rebalancer](https://github.com/LostInSpacexoxo/basis-carry-rebalancer): spot-perp cash-and-carry margin and basis rebalancer CLI and ESM library monitoring live basis, PnL drift and margin utilization with dry-run-first paired IOC/maker rebalancing and crash-recoverable journal across 10 exchanges (gate, kucoin, coinbase, hyperliquid, kraken, htx, binance, bybit, okx and bitget).
 
 **market data, funding & analytics**
 - [exchange-symbol-resolver](https://github.com/LostInSpacexoxo/exchange-symbol-resolver): keyless spot and perpetual symbol, contract-multiplier, tick/lot/min-notional/max-leverage resolver, decimal order rounder and JSON/TS exporter across 10 exchanges (gate, kucoin, coinbase, hyperliquid, kraken, htx, binance, bybit, okx and bitget).
