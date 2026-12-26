@@ -26,6 +26,7 @@ start here if you're browsing:
 ## all repos
 
 **mcp servers, agent skills, bridges & cross-language sdks**
+- [spot-perp-basis-monitor-mcp](https://github.com/LostInSpacexoxo/spot-perp-basis-monitor-mcp): spot-vs-perp annualized basis monitor and cash-and-carry leg-sizing MCP server (stdio + Streamable HTTP) with keyless live screening and dry-run-first paired order templates across 10 exchanges.
 - [multi-exchange-trading-mcp](https://github.com/LostInSpacexoxo/multi-exchange-trading-mcp): unified 10-exchange guarded trading mcp server (stdio and streamable http) with live quotes, order books, funding rates, slippage estimates, decimal rounding, balances, positions, open orders and dry-run-first order/cancel tools across gate, kucoin, coinbase, hyperliquid, kraken, htx, binance, bybit, okx and bitget.
 - [gateio-mcp-server](https://github.com/LostInSpacexoxo/gateio-mcp-server): guarded gate.io spot and usdt futures mcp server (stdio and streamable http) with 13 tools for live quotes, order books, candles, funding, rounding, slippage and dry-run-first order/cancel.
 - [kucoin-mcp-server](https://github.com/LostInSpacexoxo/kucoin-mcp-server): guarded kucoin spot and usdt futures mcp server (stdio and streamable http) with 13 tools for live quotes, order books, candles, funding, rounding, slippage and dry-run-first order/cancel.
