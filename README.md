@@ -74,6 +74,7 @@ start here if you're browsing:
 - [order-rounding-helper](https://github.com/LostInSpacexoxo/order-rounding-helper): inspect public instrument rules and preview rounded spot and linear perp orders across gate, kucoin, coinbase, kraken, htx and hyperliquid. [npm](https://www.npmjs.com/package/order-rounding-helper)
 
 **execution & trading bots** (dry-run by default)
+- [n8n-siebly-trading-nodes](https://github.com/LostInSpacexoxo/n8n-siebly-trading-nodes): n8n community market-data and trading nodes, standalone CLI, ESM library, and authenticated webhook runner across 10 exchanges (dry-run by default).
 - [declarative-order-sync](https://github.com/LostInSpacexoxo/declarative-order-sync): declarative order-ladder diff and minimal batch sync CLI and TypeScript library (dry-run by default, owned-order prefix protection, hard caps) across 10 exchanges.
 - [contingent-order-orchestrator](https://github.com/LostInSpacexoxo/contingent-order-orchestrator): multi-leg cross-venue conditional order orchestrator (fill-triggered hedge/TP legs, cross-venue OCO, resumable journal, dry-run by default) across 10 exchanges.
 - [volatility-position-sizer](https://github.com/LostInSpacexoxo/volatility-position-sizer): ATR, realized, and Parkinson volatility risk-parity position sizer and dry-run-first guarded order planner across 10 exchanges (spot & perp).
