@@ -133,6 +133,8 @@ start here if you're browsing:
 - [spot-perp-lead-lag-analyzer](https://github.com/LostInSpacexoxo/spot-perp-lead-lag-analyzer): keyless spot-versus-perp lead/lag, cross-correlation, directional predictability, and basis half-life analyzer across 10 exchanges.
 - [orderbook-replenishment-scanner](https://github.com/LostInSpacexoxo/orderbook-replenishment-scanner): keyless L2 order-book replenishment scanner measuring depth refills after public trades, with dry-run-first passive limit order planning across 10 exchanges.
 - [multi-exchange-quote-staleness-monitor](https://github.com/LostInSpacexoxo/multi-exchange-quote-staleness-monitor): keyless quote and order-book staleness monitor flagging aged timestamps, frozen books, and cross-venue mid divergence with NDJSON alerts across 10 exchanges.
+- [multi-exchange-session-vwap-cli](https://github.com/LostInSpacexoxo/multi-exchange-session-vwap-cli): keyless session VWAP and anchored VWAP band CLI and ESM library from public trades and candles across 10 exchanges, with dry-run-first guarded order planner.
+- [multi-exchange-vwap-benchmark](https://github.com/LostInSpacexoxo/multi-exchange-vwap-benchmark): keyless live execution-quality TCA and VWAP/TWAP fill benchmark CLI comparing CSV/JSONL fills against live OHLCV and L2 depth across 10 exchanges.
 
 **embeddable browser widgets** (public data only)
 - [perp-funding-calendar-widget](https://github.com/LostInSpacexoxo/perp-funding-calendar-widget): embeddable perpetual funding settlement countdown and annualized APR calendar web component (one script tag, static demo, cli snapshot and local server) across 10 exchanges, public data only.
