@@ -188,3 +188,5 @@ order commands are dry-run by default and only send real orders with `--live` an
 - [multi-exchange-funding-countdown-widget](https://github.com/LostInSpacexoxo/multi-exchange-funding-countdown-widget) — embeddable plain HTML/JS live perpetual funding countdown, next-settlement yield, and annualised APR comparison widget across all 10 Siebly SDKs
 
 - [multi-exchange-drawdown-audit-cli](https://github.com/LostInSpacexoxo/multi-exchange-drawdown-audit-cli) — keyless rolling OHLCV drawdown, underwater duration, recovery factor, Sortino/Calmar benchmark CLI and dry-run-first protective sell-stop planner across all 10 Siebly SDKs
+- [multi-exchange-stop-hunt-mcp](https://github.com/LostInSpacexoxo/multi-exchange-stop-hunt-mcp) — keyless stop-hunt, wick-sweep, and liquidity-grab detector MCP server (stdio & Streamable HTTP) across all 10 Siebly SDKs with dry-run-first fade/reclaim limit-order templates
+- [multi-exchange-depth-imbalance-widget](https://github.com/LostInSpacexoxo/multi-exchange-depth-imbalance-widget) — embeddable plain HTML/JS live L2 order-book depth imbalance, bid/ask pressure gauge, and liquidity wall tracker widget across all 10 Siebly SDKs
