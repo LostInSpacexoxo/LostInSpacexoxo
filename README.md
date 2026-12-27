@@ -276,3 +276,4 @@ order commands are dry-run by default and only send real orders with `--live` an
 - [multi-exchange-fisher-transform-cli](https://github.com/LostInSpacexoxo/multi-exchange-fisher-transform-cli) — keyless Fisher transform turning-point scanner across all 10 Siebly SDKs
 - [multi-exchange-chaikin-oscillator-cli](https://github.com/LostInSpacexoxo/multi-exchange-chaikin-oscillator-cli) — keyless Chaikin oscillator accumulation scanner from public candles and volume across all 10 Siebly SDKs
 - [multi-exchange-force-index-cli](https://github.com/LostInSpacexoxo/multi-exchange-force-index-cli) — keyless force index volume-weighted momentum scanner on public candles across all 10 Siebly SDKs
+- [multi-exchange-round-number-widget](https://github.com/LostInSpacexoxo/multi-exchange-round-number-widget) — keyless embeddable widget and CLI measuring public order-book depth and trades near round prices across all 10 Siebly SDKs with dry-run-first guarded orders
