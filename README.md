@@ -257,3 +257,5 @@ order commands are dry-run by default and only send real orders with `--live` an
 - [siebly-research-notebooks](https://github.com/LostInSpacexoxo/siebly-research-notebooks) — Jupyter notebooks for funding, basis, slippage and volatility studies across all 10 Siebly SDKs, keyless public data
 - [ha-siebly-crypto](https://github.com/LostInSpacexoxo/ha-siebly-crypto) — Home Assistant sensors for keyless price and funding plus optional read-only balances across all 10 Siebly SDKs
 - [multi-exchange-adx-cli](https://github.com/LostInSpacexoxo/multi-exchange-adx-cli) — keyless ADX and directional-movement trend-strength scanner CLI across all 10 Siebly SDKs with dry-run-first guarded orders
+- [crypto-quote-raycast](https://github.com/LostInSpacexoxo/crypto-quote-raycast) — Raycast extension for keyless quote, spread, funding and book-depth lookups across all 10 Siebly SDKs
+- [crypto-ticker-hover](https://github.com/LostInSpacexoxo/crypto-ticker-hover) — Chrome and Firefox extension that shows live price, 24h change and funding for a hovered ticker across all 10 Siebly SDKs, public data only
