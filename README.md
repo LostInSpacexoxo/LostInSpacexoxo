@@ -296,3 +296,4 @@ order commands are dry-run by default and only send real orders with `--live` an
 - [multi-exchange-accelerator-oscillator-cli](https://github.com/LostInSpacexoxo/multi-exchange-accelerator-oscillator-cli) — keyless accelerator oscillator scanner on public candles across all 10 Siebly SDKs (read-only)
 - [multi-exchange-pretty-good-oscillator-cli](https://github.com/LostInSpacexoxo/multi-exchange-pretty-good-oscillator-cli) — keyless Pretty Good Oscillator scanner on public candles across all 10 Siebly SDKs (read-only)
 - [multi-exchange-relative-momentum-index-cli](https://github.com/LostInSpacexoxo/multi-exchange-relative-momentum-index-cli) — keyless relative momentum index scanner on public candles across all 10 Siebly SDKs (read-only)
+- [multi-exchange-twiggs-money-flow-cli](https://github.com/LostInSpacexoxo/multi-exchange-twiggs-money-flow-cli) — keyless Twiggs money flow scanner on public candles across all 10 Siebly SDKs (read-only)
