@@ -287,3 +287,5 @@ order commands are dry-run by default and only send real orders with `--live` an
 - [multi-exchange-vortex-cli](https://github.com/LostInSpacexoxo/multi-exchange-vortex-cli) — keyless vortex indicator scanner comparing VI+ and VI- on public candles across all 10 Siebly SDKs (read-only)
 - [multi-exchange-klinger-cli](https://github.com/LostInSpacexoxo/multi-exchange-klinger-cli) — keyless klinger volume oscillator scanner on public candles and volume across all 10 Siebly SDKs (read-only)
 - [multi-exchange-balance-of-power-widget](https://github.com/LostInSpacexoxo/multi-exchange-balance-of-power-widget) — embeddable keyless balance of power widget, CLI and ESM library on public candles across all 10 Siebly SDKs
+- [multi-exchange-connors-rsi-cli](https://github.com/LostInSpacexoxo/multi-exchange-connors-rsi-cli) — keyless Connors RSI scanner on public candles across all 10 Siebly SDKs (read-only)
+- [multi-exchange-chande-momentum-cli](https://github.com/LostInSpacexoxo/multi-exchange-chande-momentum-cli) — keyless Chande momentum oscillator scanner on public candles across all 10 Siebly SDKs (read-only)
