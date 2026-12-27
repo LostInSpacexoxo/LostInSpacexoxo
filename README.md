@@ -247,3 +247,5 @@ order commands are dry-run by default and only send real orders with `--live` an
 - [multi-exchange-aroon-cli](https://github.com/LostInSpacexoxo/multi-exchange-aroon-cli) — keyless Aroon up/down trend-age scanner CLI across all 10 Siebly SDKs with dry-run-first guarded orders
 - [multi-exchange-williams-r-widget](https://github.com/LostInSpacexoxo/multi-exchange-williams-r-widget) — embeddable plain HTML/JS Williams %R momentum widget across all 10 Siebly SDKs using public market data
 - [multi-exchange-obv-cli](https://github.com/LostInSpacexoxo/multi-exchange-obv-cli) — keyless on-balance volume trend and divergence CLI across all 10 Siebly SDKs with dry-run-first guarded orders
+- [multi-exchange-mfi-cli](https://github.com/LostInSpacexoxo/multi-exchange-mfi-cli) — keyless money-flow index volume-weighted momentum CLI across all 10 Siebly SDKs with dry-run-first guarded orders
+- [multi-exchange-chaikin-money-flow-cli](https://github.com/LostInSpacexoxo/multi-exchange-chaikin-money-flow-cli) — keyless Chaikin money-flow accumulation and distribution CLI across all 10 Siebly SDKs with dry-run-first guarded orders
