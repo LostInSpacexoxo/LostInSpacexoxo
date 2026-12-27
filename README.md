@@ -282,3 +282,5 @@ order commands are dry-run by default and only send real orders with `--live` an
 - [multi-exchange-ppo-cli](https://github.com/LostInSpacexoxo/multi-exchange-ppo-cli) — keyless percentage price oscillator scanner comparing PPO, signal and histogram across all 10 Siebly SDKs
 - [multi-exchange-roc-cli](https://github.com/LostInSpacexoxo/multi-exchange-roc-cli) — keyless rate of change momentum scanner on public candles across all 10 Siebly SDKs
 - [multi-exchange-kst-cli](https://github.com/LostInSpacexoxo/multi-exchange-kst-cli) — keyless Know Sure Thing (KST) momentum oscillator scanner on public candles across all 10 Siebly SDKs (read-only)
+- [multi-exchange-demarker-cli](https://github.com/LostInSpacexoxo/multi-exchange-demarker-cli) — keyless DeMarker exhaustion oscillator scanner on public candles across all 10 Siebly SDKs (read-only)
+- [multi-exchange-relative-vigor-cli](https://github.com/LostInSpacexoxo/multi-exchange-relative-vigor-cli) — keyless relative vigor index scanner on public candles across all 10 Siebly SDKs (read-only)
