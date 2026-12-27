@@ -300,3 +300,4 @@ order commands are dry-run by default and only send real orders with `--live` an
 - [multi-exchange-positive-volume-index-cli](https://github.com/LostInSpacexoxo/multi-exchange-positive-volume-index-cli) — keyless positive volume index scanner on public candles across all 10 Siebly SDKs (read-only)
 - [multi-exchange-chaikin-volatility-cli](https://github.com/LostInSpacexoxo/multi-exchange-chaikin-volatility-cli) — keyless Chaikin volatility scanner on public candles across all 10 Siebly SDKs (read-only)
 - [multi-exchange-standard-deviation-cli](https://github.com/LostInSpacexoxo/multi-exchange-standard-deviation-cli) — keyless rolling standard deviation scanner on public candles across all 10 Siebly SDKs (read-only)
+- [multi-exchange-historical-volatility-cli](https://github.com/LostInSpacexoxo/multi-exchange-historical-volatility-cli) — keyless historical volatility scanner on public candles across all 10 Siebly SDKs (read-only)
