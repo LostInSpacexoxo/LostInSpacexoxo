@@ -315,3 +315,4 @@ order commands are dry-run by default and only send real orders with `--live` an
 - [multi-exchange-rogers-satchell-volatility-cli](https://github.com/LostInSpacexoxo/multi-exchange-rogers-satchell-volatility-cli) — keyless Rogers-Satchell volatility scanner on public candles across all 10 Siebly SDKs (read-only)
 - [multi-exchange-chande-kroll-stop-cli](https://github.com/LostInSpacexoxo/multi-exchange-chande-kroll-stop-cli) — keyless Chande Kroll stop scanner on public candles across all 10 Siebly SDKs (read-only)
 - [multi-exchange-guppy-multiple-moving-average-cli](https://github.com/LostInSpacexoxo/multi-exchange-guppy-multiple-moving-average-cli) — keyless Guppy multiple moving average scanner on public candles across all 10 Siebly SDKs (read-only)
+- [multi-exchange-random-walk-index-cli](https://github.com/LostInSpacexoxo/multi-exchange-random-walk-index-cli) — keyless random walk index scanner on public candles across all 10 Siebly SDKs (read-only)
