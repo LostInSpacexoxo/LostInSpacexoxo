@@ -249,3 +249,5 @@ order commands are dry-run by default and only send real orders with `--live` an
 - [multi-exchange-obv-cli](https://github.com/LostInSpacexoxo/multi-exchange-obv-cli) — keyless on-balance volume trend and divergence CLI across all 10 Siebly SDKs with dry-run-first guarded orders
 - [multi-exchange-mfi-cli](https://github.com/LostInSpacexoxo/multi-exchange-mfi-cli) — keyless money-flow index volume-weighted momentum CLI across all 10 Siebly SDKs with dry-run-first guarded orders
 - [multi-exchange-chaikin-money-flow-cli](https://github.com/LostInSpacexoxo/multi-exchange-chaikin-money-flow-cli) — keyless Chaikin money-flow accumulation and distribution CLI across all 10 Siebly SDKs with dry-run-first guarded orders
+- [node-red-contrib-siebly](https://github.com/LostInSpacexoxo/node-red-contrib-siebly) — Node-RED nodes for keyless quotes, books and trades plus guarded dry-run-first limit orders across all 10 Siebly SDKs
+- [siebly-sdk-repro-skills](https://github.com/LostInSpacexoxo/siebly-sdk-repro-skills) — agent skills and CLI that turn a failing Siebly SDK call into a redacted repro and GitHub issue draft across all 10 Siebly SDKs
