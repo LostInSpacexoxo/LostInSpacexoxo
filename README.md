@@ -313,3 +313,4 @@ order commands are dry-run by default and only send real orders with `--live` an
 - [multi-exchange-chandelier-exit-cli](https://github.com/LostInSpacexoxo/multi-exchange-chandelier-exit-cli) — keyless chandelier exit scanner on public candles across all 10 Siebly SDKs (read-only)
 - [multi-exchange-yang-zhang-volatility-cli](https://github.com/LostInSpacexoxo/multi-exchange-yang-zhang-volatility-cli) — keyless Yang-Zhang volatility scanner on public candles across all 10 Siebly SDKs (read-only)
 - [multi-exchange-rogers-satchell-volatility-cli](https://github.com/LostInSpacexoxo/multi-exchange-rogers-satchell-volatility-cli) — keyless Rogers-Satchell volatility scanner on public candles across all 10 Siebly SDKs (read-only)
+- [multi-exchange-chande-kroll-stop-cli](https://github.com/LostInSpacexoxo/multi-exchange-chande-kroll-stop-cli) — keyless Chande Kroll stop scanner on public candles across all 10 Siebly SDKs (read-only)
