@@ -272,3 +272,5 @@ order commands are dry-run by default and only send real orders with `--live` an
 - [multi-exchange-cci-cli](https://github.com/LostInSpacexoxo/multi-exchange-cci-cli) — keyless commodity channel index scanner comparing CCI extremes across all 10 Siebly SDKs
 - [multi-exchange-trix-cli](https://github.com/LostInSpacexoxo/multi-exchange-trix-cli) — keyless TRIX triple-smoothed momentum scanner comparing signal crossings across all 10 Siebly SDKs
 - [multi-exchange-jump-detector-cli](https://github.com/LostInSpacexoxo/multi-exchange-jump-detector-cli) — keyless statistical price-jump detector CLI using bipower variation and robust return scores across all 10 Siebly SDKs with dry-run-first guarded orders
+- [multi-exchange-awesome-oscillator-cli](https://github.com/LostInSpacexoxo/multi-exchange-awesome-oscillator-cli) — keyless awesome oscillator scanner comparing median-price momentum across all 10 Siebly SDKs
+- [multi-exchange-fisher-transform-cli](https://github.com/LostInSpacexoxo/multi-exchange-fisher-transform-cli) — keyless Fisher transform turning-point scanner across all 10 Siebly SDKs
