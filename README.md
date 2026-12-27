@@ -267,3 +267,4 @@ order commands are dry-run by default and only send real orders with `--live` an
 - [multi-exchange-market-tui](https://github.com/LostInSpacexoxo/multi-exchange-market-tui) — keyboard terminal dashboard for live books, funding and spreads across all 10 Siebly SDKs, public data only
 - [multi-exchange-sheets-export](https://github.com/LostInSpacexoxo/multi-exchange-sheets-export) — keyless CSV export of tickers, funding and hourly candles for Google Sheets across all 10 Siebly SDKs
 - [multi-exchange-keltner-cli](https://github.com/LostInSpacexoxo/multi-exchange-keltner-cli) — keyless Keltner channel and ATR envelope scanner comparing channel position, squeeze versus expansion, and breakouts across all 10 Siebly SDKs with dry-run-first guarded orders
+- [multi-exchange-coppock-cli](https://github.com/LostInSpacexoxo/multi-exchange-coppock-cli) — keyless Coppock curve momentum scanner comparing long-term turns across all 10 Siebly SDKs
