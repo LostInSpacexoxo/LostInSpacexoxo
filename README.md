@@ -307,3 +307,4 @@ order commands are dry-run by default and only send real orders with `--live` an
 - [multi-exchange-kama-cli](https://github.com/LostInSpacexoxo/multi-exchange-kama-cli) — keyless Kaufman adaptive moving average scanner on public candles across all 10 Siebly SDKs (read-only)
 - [multi-exchange-disparity-index-cli](https://github.com/LostInSpacexoxo/multi-exchange-disparity-index-cli) — keyless disparity index scanner on public candles across all 10 Siebly SDKs (read-only)
 - [multi-exchange-return-kurtosis-cli](https://github.com/LostInSpacexoxo/multi-exchange-return-kurtosis-cli) — keyless return kurtosis scanner on public candles across all 10 Siebly SDKs (read-only)
+- [multi-exchange-elder-impulse-cli](https://github.com/LostInSpacexoxo/multi-exchange-elder-impulse-cli) — keyless Elder impulse scanner on public candles across all 10 Siebly SDKs (read-only)
