@@ -311,3 +311,4 @@ order commands are dry-run by default and only send real orders with `--live` an
 - [multi-exchange-psychological-line-cli](https://github.com/LostInSpacexoxo/multi-exchange-psychological-line-cli) — keyless psychological line scanner on public candles across all 10 Siebly SDKs (read-only)
 - [multi-exchange-laguerre-rsi-cli](https://github.com/LostInSpacexoxo/multi-exchange-laguerre-rsi-cli) — keyless Laguerre RSI scanner on public candles across all 10 Siebly SDKs (read-only)
 - [multi-exchange-chandelier-exit-cli](https://github.com/LostInSpacexoxo/multi-exchange-chandelier-exit-cli) — keyless chandelier exit scanner on public candles across all 10 Siebly SDKs (read-only)
+- [multi-exchange-yang-zhang-volatility-cli](https://github.com/LostInSpacexoxo/multi-exchange-yang-zhang-volatility-cli) — keyless Yang-Zhang volatility scanner on public candles across all 10 Siebly SDKs (read-only)
