@@ -302,3 +302,4 @@ order commands are dry-run by default and only send real orders with `--live` an
 - [multi-exchange-standard-deviation-cli](https://github.com/LostInSpacexoxo/multi-exchange-standard-deviation-cli) — keyless rolling standard deviation scanner on public candles across all 10 Siebly SDKs (read-only)
 - [multi-exchange-historical-volatility-cli](https://github.com/LostInSpacexoxo/multi-exchange-historical-volatility-cli) — keyless historical volatility scanner on public candles across all 10 Siebly SDKs (read-only)
 - [multi-exchange-zlema-cli](https://github.com/LostInSpacexoxo/multi-exchange-zlema-cli) — keyless zero-lag EMA scanner on public candles across all 10 Siebly SDKs (read-only)
+- [multi-exchange-tema-cli](https://github.com/LostInSpacexoxo/multi-exchange-tema-cli) — keyless TEMA scanner on public candles across all 10 Siebly SDKs (read-only)
