@@ -284,3 +284,5 @@ order commands are dry-run by default and only send real orders with `--live` an
 - [multi-exchange-kst-cli](https://github.com/LostInSpacexoxo/multi-exchange-kst-cli) — keyless Know Sure Thing (KST) momentum oscillator scanner on public candles across all 10 Siebly SDKs (read-only)
 - [multi-exchange-demarker-cli](https://github.com/LostInSpacexoxo/multi-exchange-demarker-cli) — keyless DeMarker exhaustion oscillator scanner on public candles across all 10 Siebly SDKs (read-only)
 - [multi-exchange-relative-vigor-cli](https://github.com/LostInSpacexoxo/multi-exchange-relative-vigor-cli) — keyless relative vigor index scanner on public candles across all 10 Siebly SDKs (read-only)
+- [multi-exchange-vortex-cli](https://github.com/LostInSpacexoxo/multi-exchange-vortex-cli) — keyless vortex indicator scanner comparing VI+ and VI- on public candles across all 10 Siebly SDKs (read-only)
+- [multi-exchange-klinger-cli](https://github.com/LostInSpacexoxo/multi-exchange-klinger-cli) — keyless klinger volume oscillator scanner on public candles and volume across all 10 Siebly SDKs (read-only)
