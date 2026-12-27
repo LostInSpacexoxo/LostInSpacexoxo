@@ -256,3 +256,4 @@ order commands are dry-run by default and only send real orders with `--live` an
 - [exchange-api-healthcheck-action](https://github.com/LostInSpacexoxo/exchange-api-healthcheck-action) — GitHub Action and CLI that run keyless Siebly SDK smoke checks (server time, ticker, book, instrument rules) across all 10 Siebly SDKs and fail on schema drift
 - [siebly-research-notebooks](https://github.com/LostInSpacexoxo/siebly-research-notebooks) — Jupyter notebooks for funding, basis, slippage and volatility studies across all 10 Siebly SDKs, keyless public data
 - [ha-siebly-crypto](https://github.com/LostInSpacexoxo/ha-siebly-crypto) — Home Assistant sensors for keyless price and funding plus optional read-only balances across all 10 Siebly SDKs
+- [multi-exchange-adx-cli](https://github.com/LostInSpacexoxo/multi-exchange-adx-cli) — keyless ADX and directional-movement trend-strength scanner CLI across all 10 Siebly SDKs with dry-run-first guarded orders
