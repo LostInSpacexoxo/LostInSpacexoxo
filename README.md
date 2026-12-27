@@ -294,3 +294,4 @@ order commands are dry-run by default and only send real orders with `--live` an
 - [multi-exchange-alligator-cli](https://github.com/LostInSpacexoxo/multi-exchange-alligator-cli) — keyless Williams Alligator jaw, teeth and lips scanner on public hourly candles across all 10 Siebly SDKs (read-only)
 - [multi-exchange-fractals-cli](https://github.com/LostInSpacexoxo/multi-exchange-fractals-cli) — keyless Williams fractal swing-point scanner on public candles across all 10 Siebly SDKs (read-only)
 - [multi-exchange-accelerator-oscillator-cli](https://github.com/LostInSpacexoxo/multi-exchange-accelerator-oscillator-cli) — keyless accelerator oscillator scanner on public candles across all 10 Siebly SDKs (read-only)
+- [multi-exchange-pretty-good-oscillator-cli](https://github.com/LostInSpacexoxo/multi-exchange-pretty-good-oscillator-cli) — keyless Pretty Good Oscillator scanner on public candles across all 10 Siebly SDKs (read-only)
