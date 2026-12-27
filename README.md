@@ -304,3 +304,4 @@ order commands are dry-run by default and only send real orders with `--live` an
 - [multi-exchange-zlema-cli](https://github.com/LostInSpacexoxo/multi-exchange-zlema-cli) — keyless zero-lag EMA scanner on public candles across all 10 Siebly SDKs (read-only)
 - [multi-exchange-tema-cli](https://github.com/LostInSpacexoxo/multi-exchange-tema-cli) — keyless TEMA scanner on public candles across all 10 Siebly SDKs (read-only)
 - [multi-exchange-hull-moving-average-cli](https://github.com/LostInSpacexoxo/multi-exchange-hull-moving-average-cli) — keyless Hull moving average scanner on public candles across all 10 Siebly SDKs (read-only)
+- [multi-exchange-kama-cli](https://github.com/LostInSpacexoxo/multi-exchange-kama-cli) — keyless Kaufman adaptive moving average scanner on public candles across all 10 Siebly SDKs (read-only)
