@@ -269,3 +269,5 @@ order commands are dry-run by default and only send real orders with `--live` an
 - [multi-exchange-keltner-cli](https://github.com/LostInSpacexoxo/multi-exchange-keltner-cli) — keyless Keltner channel and ATR envelope scanner comparing channel position, squeeze versus expansion, and breakouts across all 10 Siebly SDKs with dry-run-first guarded orders
 - [multi-exchange-coppock-cli](https://github.com/LostInSpacexoxo/multi-exchange-coppock-cli) — keyless Coppock curve momentum scanner comparing long-term turns across all 10 Siebly SDKs
 - [multi-exchange-elder-ray-cli](https://github.com/LostInSpacexoxo/multi-exchange-elder-ray-cli) — keyless Elder Ray bull and bear power scanner across all 10 Siebly SDKs
+- [multi-exchange-cci-cli](https://github.com/LostInSpacexoxo/multi-exchange-cci-cli) — keyless commodity channel index scanner comparing CCI extremes across all 10 Siebly SDKs
+- [multi-exchange-trix-cli](https://github.com/LostInSpacexoxo/multi-exchange-trix-cli) — keyless TRIX triple-smoothed momentum scanner comparing signal crossings across all 10 Siebly SDKs
