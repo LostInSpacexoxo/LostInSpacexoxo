@@ -244,3 +244,5 @@ order commands are dry-run by default and only send real orders with `--live` an
 - [multi-exchange-volatility-cone-widget](https://github.com/LostInSpacexoxo/multi-exchange-volatility-cone-widget) — embeddable plain HTML/JS live multi-horizon realized-volatility cone and percentile regime widget with keyless public OHLCV data across all 10 Siebly SDKs
 - [multi-exchange-donchian-cli](https://github.com/LostInSpacexoxo/multi-exchange-donchian-cli) — keyless Donchian channel breakout scanner CLI comparing N-bar highs, lows, channel width, and close breakouts across all 10 Siebly SDKs
 - [multi-exchange-macd-cli](https://github.com/LostInSpacexoxo/multi-exchange-macd-cli) — keyless MACD line, signal, and histogram crossover scanner CLI across all 10 Siebly SDKs
+- [multi-exchange-aroon-cli](https://github.com/LostInSpacexoxo/multi-exchange-aroon-cli) — keyless Aroon up/down trend-age scanner CLI across all 10 Siebly SDKs with dry-run-first guarded orders
+- [multi-exchange-williams-r-widget](https://github.com/LostInSpacexoxo/multi-exchange-williams-r-widget) — embeddable plain HTML/JS Williams %R momentum widget across all 10 Siebly SDKs using public market data
