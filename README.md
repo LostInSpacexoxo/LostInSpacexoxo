@@ -143,6 +143,9 @@ start here if you're browsing:
 - [multi-exchange-vwap-benchmark](https://github.com/LostInSpacexoxo/multi-exchange-vwap-benchmark): keyless live execution-quality TCA and VWAP/TWAP fill benchmark CLI comparing CSV/JSONL fills against live OHLCV and L2 depth across 10 exchanges.
 - [multi-exchange-fee-breakeven-cli](https://github.com/LostInSpacexoxo/multi-exchange-fee-breakeven-cli): keyless maker/taker fee-tier, spread, and funding round-trip breakeven calculator CLI across 10 exchanges, with dry-run-first post-only limit-order templates.
 
+- [liquidation-cascade-monitor](https://github.com/LostInSpacexoxo/liquidation-cascade-monitor): live keyless cross-exchange liquidation, open-interest drop, and funding-flip monitor across all 10 Siebly SDKs with NDJSON/JSON alerts and dry-run-first hedge order templates.
+- [multi-exchange-trade-size-distribution](https://github.com/LostInSpacexoxo/multi-exchange-trade-size-distribution): keyless public trade-size distribution and whale-print percentile CLI summarizing public trade notionals, percentiles, and burst counts across all 10 Siebly SDKs.
+
 **embeddable browser widgets** (public data only)
 - [perp-funding-calendar-widget](https://github.com/LostInSpacexoxo/perp-funding-calendar-widget): embeddable perpetual funding settlement countdown and annualized APR calendar web component (one script tag, static demo, cli snapshot and local server) across 10 exchanges, public data only.
 - [arb-spread-matrix-widget](https://github.com/LostInSpacexoxo/arb-spread-matrix-widget): embeddable cross-exchange bid/ask spread matrix web component highlighting executable bid-above-ask routes net of taker fees (one script tag, cli snapshot and local server) across 10 exchanges, public data only.
