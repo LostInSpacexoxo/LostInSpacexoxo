@@ -281,3 +281,4 @@ order commands are dry-run by default and only send real orders with `--live` an
 - [multi-exchange-mass-index-cli](https://github.com/LostInSpacexoxo/multi-exchange-mass-index-cli) — keyless mass index reversal bulge scanner from public candle ranges across all 10 Siebly SDKs
 - [multi-exchange-ppo-cli](https://github.com/LostInSpacexoxo/multi-exchange-ppo-cli) — keyless percentage price oscillator scanner comparing PPO, signal and histogram across all 10 Siebly SDKs
 - [multi-exchange-roc-cli](https://github.com/LostInSpacexoxo/multi-exchange-roc-cli) — keyless rate of change momentum scanner on public candles across all 10 Siebly SDKs
+- [multi-exchange-kst-cli](https://github.com/LostInSpacexoxo/multi-exchange-kst-cli) — keyless Know Sure Thing (KST) momentum oscillator scanner on public candles across all 10 Siebly SDKs (read-only)
