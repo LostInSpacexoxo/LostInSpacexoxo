@@ -322,3 +322,4 @@ order commands are dry-run by default and only send real orders with `--live` an
 - [crypto-alerts-mcp-server](https://github.com/LostInSpacexoxo/crypto-alerts-mcp-server) — MCP server for price, spread, RSI and funding alerts across all 10 Siebly SDKs, with dry-run-first order plans (stdio + Streamable HTTP)
 - [multi-exchange-order-router-mcp](https://github.com/LostInSpacexoxo/multi-exchange-order-router-mcp) — MCP server comparing 10 spot order books and splitting BTC/ETH orders across venues, dry-run-first execution (stdio + Streamable HTTP)
 - [treasury-ops-mcp](https://github.com/LostInSpacexoxo/treasury-ops-mcp) — MCP server for collateral valuation, margin checks and dry-run-first treasury rebalancing across all 10 Siebly SDKs (stdio + Streamable HTTP)
+- [multi-exchange-stochastic-rsi-cli](https://github.com/LostInSpacexoxo/multi-exchange-stochastic-rsi-cli) — keyless stochastic RSI comparison CLI and ESM library across all 10 Siebly SDKs (read-only)
