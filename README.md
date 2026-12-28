@@ -319,3 +319,4 @@ order commands are dry-run by default and only send real orders with `--live` an
 - [multi-exchange-inertia-cli](https://github.com/LostInSpacexoxo/multi-exchange-inertia-cli) — keyless inertia indicator scanner on public candles across all 10 Siebly SDKs (read-only)
 - [multi-exchange-cyber-cycle-cli](https://github.com/LostInSpacexoxo/multi-exchange-cyber-cycle-cli) — keyless Ehlers Cyber Cycle scanner on public candles across all 10 Siebly SDKs (read-only)
 - [multi-exchange-bollinger-bandwidth-cli](https://github.com/LostInSpacexoxo/multi-exchange-bollinger-bandwidth-cli) — keyless Bollinger bandwidth scanner on public candles across all 10 Siebly SDKs (read-only)
+- [crypto-alerts-mcp-server](https://github.com/LostInSpacexoxo/crypto-alerts-mcp-server) — MCP server for price, spread, RSI and funding alerts across all 10 Siebly SDKs, with dry-run-first order plans (stdio + Streamable HTTP)
